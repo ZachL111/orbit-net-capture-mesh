@@ -1,0 +1,7 @@
+name,demand,capacity,latency,risk,weight,score,decision,reason
+baseline,67,88,18,14,6,104,review,networking baseline scenario exercises the review path for bounded failure handling
+pressure,77,75,26,22,9,51,review,networking pressure scenario exercises the review path for bounded failure handling
+surge,99,99,22,15,12,182,accept,networking surge scenario keeps the local fixture within the modeled acceptance band
+degraded,73,57,32,24,8,-13,review,networking degraded scenario exercises the review path for bounded failure handling
+recovery,91,107,21,13,9,176,accept,networking recovery scenario keeps the local fixture within the modeled acceptance band
+boundary,78,82,24,19,7,75,review,networking boundary scenario exercises the review path for bounded failure handling
