@@ -1,0 +1,6 @@
+name,focus,signal,slack,drag,confidence,score,lane
+baseline,packet span,77,24,30,66,154,ship
+stress,retry pressure,52,50,26,87,163,ship
+edge,route drift,52,32,18,80,162,ship
+recovery,socket risk,54,27,15,53,143,ship
+stale,packet span,52,42,31,59,112,watch

@@ -1,0 +1,73 @@
+{
+  "repo": "orbit-net-capture-mesh",
+  "language": "TypeScript",
+  "category": "Networking",
+  "goal": "Design a TypeScript verification harness for capture systems, covering security rule linting, safe and unsafe fixtures, and failure-oriented tests.",
+  "review_model": {
+    "terms": [
+      "packet span",
+      "retry pressure",
+      "route drift",
+      "socket risk"
+    ],
+    "lanes": [
+      "ship",
+      "watch",
+      "hold"
+    ],
+    "score": "signal * 2 + slack + confidence - drag * 3",
+    "purpose": "surface the domain-specific cases that need the most careful review"
+  },
+  "cases": [
+    {
+      "name": "baseline",
+      "focus": "packet span",
+      "signal": 77,
+      "slack": 24,
+      "drag": 30,
+      "confidence": 66,
+      "score": 154,
+      "lane": "ship"
+    },
+    {
+      "name": "stress",
+      "focus": "retry pressure",
+      "signal": 52,
+      "slack": 50,
+      "drag": 26,
+      "confidence": 87,
+      "score": 163,
+      "lane": "ship"
+    },
+    {
+      "name": "edge",
+      "focus": "route drift",
+      "signal": 52,
+      "slack": 32,
+      "drag": 18,
+      "confidence": 80,
+      "score": 162,
+      "lane": "ship"
+    },
+    {
+      "name": "recovery",
+      "focus": "socket risk",
+      "signal": 54,
+      "slack": 27,
+      "drag": 15,
+      "confidence": 53,
+      "score": 143,
+      "lane": "ship"
+    },
+    {
+      "name": "stale",
+      "focus": "packet span",
+      "signal": 52,
+      "slack": 42,
+      "drag": 31,
+      "confidence": 59,
+      "score": 112,
+      "lane": "watch"
+    }
+  ]
+}
